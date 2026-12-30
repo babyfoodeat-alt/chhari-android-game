@@ -2,7 +2,9 @@
 
 A complete, offline-first Android game built with **Kotlin**, **Jetpack Compose**, **MVVM**, **Room**, **DataStore**, **Coroutines/Flow**, and **Compose Canvas** physics & board rendering.
 
-> **Download APK:** Grab the installable **`Chhari-v1.0.0-release.apk`** directly from [GitHub Releases](https://github.com/babyfoodeat-alt/chhari-android-game/releases/tag/v1.0.0).
+> **Download Installable APK:**
+> - Direct download: [`apk/Chhari-v1.0.0-release.apk`](https://github.com/babyfoodeat-alt/chhari-android-game/raw/main/apk/Chhari-v1.0.0-release.apk) (12 MB, signed release build)
+> - Or from the latest [GitHub Actions](https://github.com/babyfoodeat-alt/chhari-android-game/actions) build artifacts.
 
 ## Features Implemented
 - **Full Authentic Chhari Rules** (`ChhariGameEngine` & `ChhariRules` — completely independent of UI)
