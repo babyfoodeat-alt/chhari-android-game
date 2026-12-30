@@ -1,0 +1,146 @@
+package com.chhari.game.localization
+
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.unit.LayoutDirection
+import kotlinx.serialization.Serializable
+
+/**
+ * All 6 supported languages for Chhari with automatic RTL/LTR layout direction.
+ */
+@Serializable
+enum class AppLanguage(
+    val code: String,
+    val nativeName: String,
+    val englishName: String,
+    val isRtl: Boolean,
+) {
+    ENGLISH("en", "English", "English", false),
+    URDU("ur", "اردو", "Urdu", true),
+    HINDI("hi", "हिन्दी", "Hindi", false),
+    PUNJABI_SHAHMUKHI("pnb", "پنجابی (شاہ مکھی)", "Punjabi (Shahmukhi)", true),
+    PUNJABI_GURMUKHI("pa", "ਪੰਜਾਬੀ (ਗੁਰਮੁਖੀ)", "Punjabi (Gurmukhi)", false),
+    SARAIKI("skr", "سرائیکی", "Saraiki", true);
+
+    val layoutDirection: LayoutDirection
+        get() = if (isRtl) LayoutDirection.Rtl else LayoutDirection.Ltr
+}
+
+data class LocalizedStrings(
+    val appTitle: String,
+    val appSubtitle: String,
+    val playGame: String,
+    val resumeMatch: String,
+    val playWithComputer: String,
+    val localMultiplayer: String,
+    val howToPlay: String,
+    val gameRules: String,
+    val historyStats: String,
+    val language: String,
+    val settings: String,
+    val about: String,
+    val back: String,
+    val next: String,
+    val startMatch: String,
+    val cancel: String,
+    val confirm: String,
+    val close: String,
+    // Game mode
+    val selectGameMode: String,
+    val individual4P: String,
+    val individual4PDesc: String,
+    val team2v2: String,
+    val team2v2Desc: String,
+    val teamA: String,
+    val teamB: String,
+    // Match settings
+    val matchSettings: String,
+    val kuttRule: String,
+    val kuttRequired: String,
+    val kuttRequiredDesc: String,
+    val noKuttRequired: String,
+    val noKuttRequiredDesc: String,
+    val captureBonusRule: String,
+    val sameGotiOnly: String,
+    val sameGotiOnlyDesc: String,
+    val anyGoti: String,
+    val anyGotiDesc: String,
+    val quickThrowMode: String,
+    val realisticThrowMode: String,
+    val animations: String,
+    val soundEffects: String,
+    val backgroundMusic: String,
+    val allSound: String,
+    // Player setup
+    val playerSetup: String,
+    val human: String,
+    val computerAi: String,
+    val easy: String,
+    val medium: String,
+    val hard: String,
+    val yellow: String,
+    val blue: String,
+    val green: String,
+    val red: String,
+    val top: String,
+    val left: String,
+    val right: String,
+    val bottom: String,
+    // Gameplay
+    val yourTurn: String,
+    val aiThinking: String,
+    val throwSticks: String,
+    val throwAgain: String,
+    val arrangeSticksHint: String,
+    val styleNormal: String,
+    val styleGentle: String,
+    val styleStrong: String,
+    val styleFast: String,
+    val chariLabel: String,
+    val pointsLabel: String,
+    val remainingLabel: String,
+    val bonusPoolLabel: String,
+    val ordinaryPoolLabel: String,
+    val enterFromHome: String,
+    val outerRoute: String,
+    val innerRoute: String,
+    val winningBox: String,
+    val moveAction: String,
+    val skipNextTurn: String,
+    val routeUnlocked: String,
+    val routeLocked: String,
+    val pakkiLabel: String,
+    val kachiLabel: String,
+    val finishedLabel: String,
+    val stackProtected: String,
+    val captureBanner: String,
+    val bonusAwardedBanner: String,
+    val pakkiBanner: String,
+    val lockOpenedBanner: String,
+    val lockResetBanner: String,
+    val need148ToStart: String,
+    val cannotExceedWinBox: String,
+    val innerLockedNeedKutt: String,
+    val noEligibleGoti: String,
+    val selectGotiHint: String,
+    val selectStepsLabel: String,
+    // Pause & Result
+    val pausedTitle: String,
+    val resume: String,
+    val restartMatch: String,
+    val exitToMenu: String,
+    val confirmRestartMsg: String,
+    val confirmExitMsg: String,
+    val victoryTitle: String,
+    val winnerLabel: String,
+    val matchDuration: String,
+    val capturesLabel: String,
+    val playAgain: String,
+    val mainMenu: String,
+    val noMatchesYet: String,
+    val clearHistory: String,
+    val aboutText: String,
+    val rulesSections: List<Pair<String, String>>,
+)
+
+val LocalStrings = staticCompositionLocalOf<LocalizedStrings> { LocalizationProvider.stringsFor(AppLanguage.ENGLISH) }
+val LocalAppLanguage = staticCompositionLocalOf<AppLanguage> { AppLanguage.ENGLISH }

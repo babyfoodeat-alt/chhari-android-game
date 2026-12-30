@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Decorative golden square board motif -->
+    <path
+        android:fillColor="#D9A043"
+        android:pathData="M30,30h48v48h-48z" />
+    <path
+        android:fillColor="#5B361D"
+        android:pathData="M35,35h38v38h-38z" />
+    <!-- Four Chhari sticks crossed diagonally / parallel -->
+    <path
+        android:fillColor="#F5EAD6"
+        android:pathData="M38,40l6,0l0,28l-6,0z" />
+    <path
+        android:fillColor="#B07A4B"
+        android:pathData="M48,40l6,0l0,28l-6,0z" />
+    <path
+        android:fillColor="#F5EAD6"
+        android:pathData="M58,40l6,0l0,28l-6,0z" />
+    <path
+        android:fillColor="#B07A4B"
+        android:pathData="M68,40l6,0l0,28l-6,0z" />
+    <!-- Four player color dots -->
+    <path
+        android:fillColor="#F4C430"
+        android:pathData="M54,23a5,5 0,1 0,0.01 0z" />
+    <path
+        android:fillColor="#2E74C9"
+        android:pathData="M23,54a5,5 0,1 0,0.01 0z" />
+    <path
+        android:fillColor="#2E9E5B"
+        android:pathData="M85,54a5,5 0,1 0,0.01 0z" />
+    <path
+        android:fillColor="#D63B30"
+        android:pathData="M54,85a5,5 0,1 0,0.01 0z" />
+</vector>
